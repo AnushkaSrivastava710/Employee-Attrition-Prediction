@@ -1,3 +1,7 @@
+## 🚀 Live Demo
+
+[Click here to view Employee Attrition Prediction](https://mlmodel-b4etj5ybz4hjkvg8ilgryj.streamlit.app/)
+
 # Employee Attrition Prediction Dashboard
 
 This project is a comprehensive Machine Learning Dashboard built with **Streamlit** to predict employee attrition risk. It uses advanced predictive models to help HR professionals and managers identify employees who are at risk of leaving the company, enabling proactive retention strategies.
