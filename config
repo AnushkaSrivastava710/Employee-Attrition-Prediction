@@ -1,2 +1,16 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/architcoder1234/EmployeeAttritionPrediction.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[pull]
+	rebase = false
 [branch "main"]
-	gk-last-accessed = 2026-07-13T04:52:03.878Z
+	remote = origin
+	merge = refs/heads/main
+	vscode-merge-base = origin/main
